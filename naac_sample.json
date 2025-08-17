@@ -1,0 +1,225 @@
+Here is the extracted data in JSON format with the specified keys:
+
+```
+[
+  {
+    "Research Title": "A Hybrid Approach for Image Segmentation using Fuzzy Clustering and Level Set Method",
+    "Journal": "International Journal of Image, Graphics and Signal Processing",
+    "Impact Factor": null,
+    "Faculty Involved": null,
+    "Department": null
+  },
+  {
+    "Research Title": "A Combined Approach using Fuzzy Clustering and Local Image Fitting Level Set Method for Global Image Segmentation",
+    "Journal": "Canadian Journal on Image Processing and Computer Vision",
+    "Impact Factor": null,
+    "Faculty Involved": null,
+    "Department": null
+  },
+  {
+    "Research Title": "Trusted Energy-Aware, Hierarchical Routing (TEAHR) for Wireless Sensor Networks",
+    "Journal": "Sensors",
+    "Impact Factor": 4.8,
+    "Faculty Involved": Vikas, Charu Wahi, B. B. Sagar, Manisha Manjul,
+    "Department": null
+  },
+  {
+    "Research Title": "Ensemble Learning based Intrusion Detection for Wireless Sesnor Network Environment",
+    "Journal": "International Journal of Performability Engineering",
+    "Impact Factor": null,
+    "Faculty Involved": Vikas Kumar, Charu Wahi, B.B. Sagar, Manisha Manjul,
+    "Department": null
+  },
+  {
+    "Research Title": "A trust-based secure AODV routing scheme for MANET",
+    "Journal": "International Journal of Ad Hoc and Ubiquitous Computing",
+    "Impact Factor": 4.2,
+    "Faculty Involved": Charu Wahi, Shampa Chakraverty, Vandana Bhattacherjee,
+    "Department": null
+  },
+  {
+    "Research Title": "Secured AODV to prevent Single and Collaborative Black Hole Attack in MANETs",
+    "Journal": "International Journal of Innovative Technology and Exploring Engineering (IJITEE)",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Current Taxonomy of Trust based Secure Routing in MANETs",
+    "Journal": "Journal of Advanced Research in Dynamical & Control Systems",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, Vandana Bhattacherjee, Shampa Chakraverty,
+    "Department": null
+  },
+  {
+    "Research Title": "A Survey of the Various Identity-based Encryption Techniques in Wireless Sensor Networks",
+    "Journal": "International Journal of Advanced Research in Computer and Communication Engineering",
+    "Impact Factor": null,
+    "Faculty Involved": Shrishty Gautam, Charu Wahi, Seema Sharma,
+    "Department": null
+  },
+  {
+    "Research Title": "Performance Evaluation of AODV with and without Black Hole Attack in MANETs",
+    "Journal": "International Journal on Recent and Innovation Trends in Computing and Communication",
+    "Impact Factor": null,
+    "Faculty Involved": Devottam Gaurav, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Security Analysis of Routing Protocols for Wireless Sensor Networks",
+    "Journal": "International Journal of Applied Engineering Research",
+    "Impact Factor": null,
+    "Faculty Involved": Celia John, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Vulnerabilities of Routing Protocols in Wireless Sensor Networks",
+    "Journal": "International Journal of Advanced Research in Computer and Communication Engineering",
+    "Impact Factor": null,
+    "Faculty Involved": Celia John, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Current State of Art of Energy Efficient PEGASIS Routing protocols in WSNs",
+    "Journal": "International Journal of Advanced Research in Computer Science and Software Engineering",
+    "Impact Factor": null,
+    "Faculty Involved": Priyanka Kalkandha, Charu Wahi, Seema Sharma, Sanjay K. Sonbhadra,
+    "Department": null
+  },
+  {
+    "Research Title": "Blackhole Prevention Algorithms for AODV in Mobile Ad Hoc Network – A Review",
+    "Journal": "International Journal of Scientific & Engineering Research",
+    "Impact Factor": null,
+    "Faculty Involved": Devottam Gaurav, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Quality of Service based Routing in Mobile Ad hoc Network – A Review",
+    "Journal": "International Journal of Scientific & Engineering Research",
+    "Impact Factor": null,
+    "Faculty Involved": Spriha Johari, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Hindi Digits Recognition System on Speech Data Collected in Different Natural Noise Environments",
+    "Journal": "International Conference on Signal and Image Processing (SIGPRO 2015)",
+    "Impact Factor": null,
+    "Faculty Involved": Babita Saxena, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Survey of Security Issues in Routing of Mobile Ad Hoc Networks",
+    "Journal": "International Journal of Computer Networking, Wireless and Mobile Communications (IJCNWMC)",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, Sanjay Kumar Sonbhadra,
+    "Department": null
+  },
+  {
+    "Research Title": "Performance evaluation of routing protocols with variation in node speed for mobile ad-hoc networks",
+    "Journal": "International Journal of Computer Networking, Wireless and Mobile Communications (IJCNWMC)",
+    "Impact Factor": null,
+    "Faculty Involved": Sanjay K. Sonbhadra, Charu Wahi,
+    "Department": null
+  },
+  {
+    "Research Title": "Effect of Scalability and Mobility on On-Demand Routing protocols in a Mobile Ad-Hoc Network",
+    "Journal": "2012 International Conference on Software and Computing Technology (ICSCT 2012)",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, Sanjay K. Sonbhadra, Dr. Shampa Chakraverty, Dr. V. Bhattacharya,
+    "Department": null
+  },
+  {
+    "Research Title": "Performance evaluation of MANET routing protocols for mobility using QualNet",
+    "Journal": "Int. Conf. on Cloud Computing and E-Governance (ICCCEG)",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, Sanjay Kumar Sonbhadra, Dr. Shampa Chakraverty, Dr. Vandana Bhattacharya,
+    "Department": null
+  },
+  {
+    "Research Title": "Mobile Ad Hoc Network Routing Protocols: A Comparative Study",
+    "Journal": "International Journal of Ad-Hoc, Sensor & Ubiquitous Computing (IJASUC)",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, Sanjay Kumar Sonbhadra,
+    "Department": null
+  },
+  {
+    "Research Title": "Comparison Of Proactive And Reactive Routing Protocols In Mobile Adhoc Network Using Routing Protocol Property",
+    "Journal": "International Journal of Emerging Technology and Advanced Engineering",
+    "Impact Factor": null,
+    "Faculty Involved": Basu Dev Shivahare, Charu Wahi, Shalini Shivhare,
+    "Department": null
+  },
+  {
+    "Research Title": "Comparative study of Routing protocols in Mobile Ad-Hoc Network",
+    "Journal": "NCICT",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, Sanjay Kumar Sonbhadra,
+    "Department": null
+  },
+  {
+    "Research Title": "A Faired Quality of Service Assured MAC protocol for Mobile Adhoc Network",
+    "Journal": "International Conference on Computing, Communication and Networking",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, D.D. Seth,
+    "Department": null
+  },
+  {
+    "Research Title": "Medium Access Control Protocol for Multihop Mobile Adhoc Network",
+    "Journal": "National Conference on Advancements in Information and Communication Technology (NCAICT)",
+    "Impact Factor": null,
+    "Faculty Involved": Charu Wahi, D.D. Seth,
+    "Department": null
+  },
+  {
+    "Research Title": "On the Philosophy of Statistical Bounds: A Case Study on a Determinant Algorithm",
+    "Journal": "Journal of Modern Mathematics and Statistics",
+    "Impact Factor": null,
+    "Faculty Involved": null,
+    "Department": null
+  },
+  {
+    "Research Title": "Conditional Entropy-based Hybrid DDoS Detection Model for IoT networks",
+    "Journal": "Computers and Security",
+    "Impact Factor": 4.8,
+    "Faculty Involved": Nimisha Pandey, Pramod Kumar Mishra,
+    "Department": null
+  },
+  {
+    "Research Title": "An intelligent hybrid classification model for heart disease detection using imbalanced electrocardiogram signals",
+    "Journal": "The Journal of Supercomputing",
+    "Impact Factor": 5.6,
+    "Faculty Involved": Ketu, S., & Mishra, P. K.,
+    "Department": null
+  },
+  {
+    "Research Title": "Fuzzy based multi-criteria based cluster head selection for enhancing network lifetime and efficient energy consumption",
+    "Journal": "Concurrency and Computation: Practice and Experience",
+    "Impact Factor": 2.0,
+    "Faculty Involved": Srivastava, A., & Mishra, P. K.,
+    "Department": null
+  },
+  {
+    "Research Title": "IDA: Improved dragonfly algorithm for load balanced cluster heads selection in wireless sensor networks",
+    "Journal": "Peer-to-Peer Netw. Appl.",
+    "Impact Factor": 4.2,
+    "Faculty Involved": Srivastava, A., & Mishra, P. K.,
+    "Department": null
+  },
+  {
+    "Research Title": "Devising a hybrid approach for near real-time DDoS detection in IoT",
+    "Journal": "Computers and Electrical Engineering",
+    "Impact Factor": 4.3,
+    "Faculty Involved": Nimisha Pandey and Pramod Kumar Mishra,
+    "Department": null
+  },
+  {
+    "Research Title": "Inception UNet architecture for breast tumor segmentation and detection using hybrid deep learning approach",
+    "Journal": "Multimedia Tools and Applications",
+    "Impact Factor": 3.0,
+    "Faculty Involved": Sharma, Ajay & Mishra , P K,
+    "Department": null
+  }
+]
+```
+
+Note that some of the fields may be missing or null if the information is not available in the provided text.
